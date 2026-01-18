@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RumahNyaman - Perlengkapan Rumah Tangga</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Rumah<span>Nyaman</span></div>
+            
+            <div class="nav-right">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+                
+                <div class="cart-wrapper" onclick="toggleCartModal()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <div class="menu-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ciptakan Kenyamanan di Setiap Sudut Rumah</h1>
+            <p>Koleksi peralatan rumah tangga premium.</p>
+            <a href="#produk" class="btn-main">Lihat Koleksi</a>
+        </div>
+    </section>
+
+    <section id="produk" class="container">
+        <div class="section-title">
+            <h2>Produk Unggulan</h2>
+            <div class="underline"></div>
+            <div class="search-box">
+                <input type="text" id="searchInput" onkeyup="searchProduct()" placeholder="Cari produk...">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/panci.jpg' alt='Panci Global Eagle' onerror="this.src='https://via.placeholder.com/300x200?text=Gambar+Panci'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Panci Global Eagle</h3>
+                    <p class='price'>Rp 45.000</p>
+                    <button class='btn-buy' onclick="addToCart('Panci Global Eagle', 450000, 'images/panci.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/lampu tidur aesthetic.jpeg' alt='Lampu Tidur Estetik' onerror="this.src='https://via.placeholder.com/300x200?text=Gambar+Lampu'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Lampu Tidur Estetik</h3>
+                    <p class='price'>Rp 50.000</p>
+                    <button class='btn-buy' onclick="addToCart('Lampu Tidur Estetik', 120000, 'images/lampu tidur aesthetic.jpeg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/vacuum.jpg' alt='Vacuum Cleaner Portable' onerror="this.src='https://via.placeholder.com/300x200?text=Gambar+Vacuum'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Vacuum Cleaner Portable</h3>
+                    <p class='price'>Rp 150.000</p>
+                    <button class='btn-buy' onclick="addToCart('Vacuum Cleaner Portable', 850000, 'images/vacuum.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/rak.jpg' alt='Rak Kayu Minimalis' onerror="this.src='https://via.placeholder.com/300x200?text=Gambar+Rak'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Rak Kayu Minimalis</h3>
+                    <p class='price'>Rp 75.000</p>
+                    <button class='btn-buy' onclick="addToCart('Rak Kayu Minimalis', 75000, 'images/rak.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="tentang" class="about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tentang Kami</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Solusi Rumah Modern & Nyaman</h3>
+                    <p>Selamat datang di <b>RumahNyaman</b>. Kami percaya bahwa rumah adalah tempat di mana cerita indah bermula. Sejak 2024, kami berkomitmen menyediakan perlengkapan rumah tangga yang tidak hanya fungsional, tetapi juga menambah nilai estetika hunian Anda.</p>
+                    <p>Setiap produk kami kurasi dengan hati-hati untuk memastikan kualitas terbaik dengan harga yang tetap terjangkau bagi keluarga Indonesia.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <i class="fas fa-box-open"></i>
+                        <h4>1000+</h4>
+                        <p>Produk Terjual</p>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-smile"></i>
+                        <h4>500+</h4>
+                        <p>Pelanggan Puas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hubungi Kami</h2>
+                <div class="underline"></div>
+                <p style="text-align: center; color: #666;">Punya pertanyaan? Kirim pesan langsung ke WhatsApp kami.</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="contactName" placeholder="Nama Anda" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="contactMessage" rows="5" placeholder="Tulis pesan atau pertanyaan Anda di sini..." required></textarea>
+                    </div>
+                    <button class="btn-main" onclick="sendContactWA()" style="width: 100%; border:none; cursor:pointer;">
+                        <i class="fab fa-whatsapp"></i> Kirim Pesan
+                    </button>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jl. Rumah Nyaman No. 123, Yogyakarta</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>halo@rumahnyaman.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon / WA</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2><i class="fas fa-shopping-bag"></i> Keranjang</h2>
+                <span class="close-cart" onclick="toggleCartModal()">&times;</span>
+            </div>
+            <div id="cartItemsContainer" class="cart-body"></div>
+            <div class="cart-footer">
+                <div class="total-price">Total: <span id="cartTotal">Rp 0</span></div>
+                <button class="btn-checkout" onclick="checkoutWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> Checkout Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast">Produk ditambahkan!</div>
+
+    <footer>
+        <p>&copy; <span id="year"></span> <b>RumahNyaman</b>.</p>
+    </footer>
+
+    <script>
+        // --- 1. SET TAHUN FOOTER SECARA OTOMATIS (PENGGANTI PHP DATE) ---
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // --- 2. LOGIKA KERANJANG & TOKO ---
+        let cart = [];
+        const waNumber = "6287777295821"; // GANTI DENGAN NOMOR WA ASLI ANDA
+
+        function addToCart(name, price, img) {
+            cart.push({ name, price, img });
+            updateCartCount();
+            showToast(`✅ ${name} masuk keranjang!`);
+            renderCartItems();
+        }
+
+        function updateCartCount() { document.getElementById('cart-count').innerText = cart.length; }
+
+        function toggleCartModal() {
+            const modal = document.getElementById('cartModal');
+            modal.style.display = (modal.style.display === "flex") ? "none" : "flex";
+            if(modal.style.display === "flex") renderCartItems();
+        }
+
+        function renderCartItems() {
+            const container = document.getElementById('cartItemsContainer');
+            const totalSpan = document.getElementById('cartTotal');
+            if (cart.length === 0) {
+                container.innerHTML = '<p style="text-align:center; color:#888; margin-top:20px;">Keranjang kosong.</p>';
+                totalSpan.innerText = "Rp 0";
+                return;
+            }
+            let html = '', total = 0;
+            cart.forEach((item, i) => {
+                total += item.price;
+                html += `
+                <div class="cart-item">
+                    <img src="${item.img}" onerror="this.src='https://via.placeholder.com/50'">
+                    <div class="item-details">
+                        <h4>${item.name}</h4>
+                        <p>Rp ${item.price.toLocaleString('id-ID')}</p>
+                    </div>
+                    <button class="btn-remove" onclick="removeItem(${i})"><i class="fas fa-trash"></i></button>
+                </div>`;
+            });
+            container.innerHTML = html;
+            totalSpan.innerText = 'Rp ' + total.toLocaleString('id-ID');
+        }
+
+        function removeItem(i) { cart.splice(i, 1); updateCartCount(); renderCartItems(); }
+
+        function checkoutWhatsApp() {
+            if (cart.length === 0) return showToast("⚠️ Keranjang kosong!");
+            let msg = "Halo RumahNyaman, saya mau order:\n\n";
+            let total = 0;
+            cart.forEach((item, i) => { 
+                msg += `${i+1}. ${item.name} - Rp ${item.price.toLocaleString('id-ID')}\n`; 
+                total += item.price; 
+            });
+            msg += `\n*Total: Rp ${total.toLocaleString('id-ID')}*`;
+            window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        function sendContactWA() {
+            const name = document.getElementById('contactName').value;
+            const message = document.getElementById('contactMessage').value;
+
+            if(name === "" || message === "") {
+                showToast("⚠️ Harap isi Nama dan Pesan!");
+                return;
+            }
+
+            const waText = `Halo Admin, saya *${name}*.\n\nIsi Pesan:\n${message}`;
+            window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(waText)}`, '_blank');
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById("toast"); t.innerText = msg; t.className = "show";
+            setTimeout(() => t.className = t.className.replace("show", ""), 3000);
+        }
+
+        function searchProduct() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let cards = document.getElementsByClassName('product-card');
+            for (let i=0; i<cards.length; i++) {
+                let title = cards[i].getElementsByClassName('product-name')[0].innerText.toLowerCase();
+                cards[i].style.display = title.includes(input) ? "" : "none";
+            }
+        }
+        
+        function toggleMenu() { document.getElementById('navLinks').classList.toggle('active'); }
+        window.onclick = function(e) { if (e.target == document.getElementById('cartModal')) toggleCartModal(); }
+    </script>
+</body>
+</html>
