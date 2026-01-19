@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
 </head>
 <body>
 
@@ -42,7 +41,7 @@
             <a href="#produk" class="btn-main">Lihat Koleksi</a>
         </div>
     </section>
-
+    
     <section id="produk" class="container">
         <div class="section-title">
             <h2>Produk Unggulan</h2>
@@ -109,6 +108,39 @@
         </div>
     </section>
 
+    <section class="problem-solver-section">
+        <div class="solver-container">
+            <div class="solver-item">
+                <div class="icon-box">
+                    <i class="fas fa-couch"></i>
+                </div>
+                <div class="text-box">
+                    <h4>Anti Sumpek</h4>
+                    <p>Solusi hemat ruang untuk hunian yang lebih lega dan rapi seketika.</p>
+                </div>
+            </div>
+            
+            <div class="solver-item middle-item">
+                <div class="icon-box">
+                    <i class="fas fa-tags"></i>
+                </div>
+                <div class="text-box">
+                    <h4>Estetik & Hemat</h4>
+                    <p>Tampilan mewah ala Pinterest dengan harga yang ramah di kantong.</p>
+                </div>
+            </div>
+
+            <div class="solver-item">
+                <div class="icon-box">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="text-box">
+                    <h4>Kualitas Awet</h4>
+                    <p>Material pilihan yang tahan lama, bukan barang sekali pakai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
     <section id="tentang" class="about-section">
         <div class="container">
             <div class="section-title">
@@ -208,12 +240,11 @@
     </footer>
 
     <script>
-        // --- 1. SET TAHUN FOOTER SECARA OTOMATIS (PENGGANTI PHP DATE) ---
+        // --- SCRIPT UTAMA ---
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // --- 2. LOGIKA KERANJANG & TOKO ---
         let cart = [];
-        const waNumber = "6287777295821"; // GANTI DENGAN NOMOR WA ASLI ANDA
+        const waNumber = "6287777295821"; // Nomor WA
 
         function addToCart(name, price, img) {
             cart.push({ name, price, img });
@@ -272,12 +303,8 @@
         function sendContactWA() {
             const name = document.getElementById('contactName').value;
             const message = document.getElementById('contactMessage').value;
-
-            if(name === "" || message === "") {
-                showToast("⚠️ Harap isi Nama dan Pesan!");
-                return;
-            }
-
+            if(name === "" || message === "") return showToast("⚠️ Harap isi Nama dan Pesan!");
+            
             const waText = `Halo Admin, saya *${name}*.\n\nIsi Pesan:\n${message}`;
             window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(waText)}`, '_blank');
         }

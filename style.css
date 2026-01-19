@@ -618,3 +618,97 @@ footer {
         max-width: 100%;
     }
 }
+
+/* =========================================
+   CSS BARU: PROBLEM SOLVER (Updated Position)
+   Letakkan di bagian paling bawah style.css
+========================================= */
+
+/* Section ini sekarang menjadi pemisah antar konten */
+.problem-solver-section {
+    padding: 60px 8%; /* Memberikan jarak atas bawah */
+    background-color: #f9f9f9; /* Memberikan latar belakang sedikit abu agar beda */
+    margin-bottom: 20px;
+}
+
+/* Kotak Putih Utama */
+.solver-container {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Bayangan lebih halus */
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    justify-content: space-between;
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto;
+    border: 1px solid #eee; /* Tambahan border tipis agar rapi */
+}
+
+/* Item per poin */
+.solver-item {
+    flex: 1 1 300px;
+    display: flex;
+    align-items: flex-start;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* Garis pemisah untuk item tengah */
+.solver-item.middle-item {
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+}
+
+/* Ikon Hijau */
+.icon-box {
+    font-size: 2rem;
+    color: #ff6b6b;
+    margin-right: 15px;
+    background: #eafaf1;
+    padding: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+}
+
+/* Teks */
+.text-box h4 {
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.text-box p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Responsif di HP */
+@media (max-width: 768px) {
+    .problem-solver-section {
+        padding: 40px 5%;
+    }
+    
+    .solver-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .solver-item {
+        border: none !important;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 20px;
+    }
+
+    .solver-item:last-child {
+        border-bottom: none;
+    }
+}
