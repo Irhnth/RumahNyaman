@@ -11,7 +11,7 @@
 <body>
 
     <header>
-        <nav class="navbar">
+        <nav class="navbar" id="navbar">
             <div class="logo">Rumah<span>Nyaman</span></div>
             
             <div class="nav-right">
@@ -36,14 +36,14 @@
 
     <section class="hero">
         <div class="hero-content">
-            <h1>Ciptakan Kenyamanan di Setiap Sudut Rumah</h1>
-            <p>Koleksi peralatan rumah tangga premium.</p>
-            <a href="#produk" class="btn-main">Lihat Koleksi</a>
+            <h1 id="hero-title"></h1> 
+            <p class="fade-in-delay">Koleksi peralatan rumah tangga premium.</p>
+            <a href="#produk" class="btn-main fade-in-delay">Lihat Koleksi</a>
         </div>
     </section>
     
     <section id="produk" class="container">
-        <div class="section-title">
+        <div class="section-title reveal">
             <h2>Produk Unggulan</h2>
             <div class="underline"></div>
             <div class="search-box">
@@ -52,7 +52,7 @@
             </div>
         </div>
 
-        <div class="product-grid">
+        <div class="product-grid reveal">
             <div class='product-card'>
                 <div class='img-container'>
                     <img src='images/panci.jpg' alt='Panci Global Eagle' onerror="this.src='https://via.placeholder.com/300x200?text=Gambar+Panci'">
@@ -105,35 +105,79 @@
                 </div>
             </div>
 
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/pisau.jpg' alt='Set Pisau Dapur' onerror="this.src='https://via.placeholder.com/300x200?text=Set+Pisau+Dapur'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Set Pisau Dapur</h3>
+                    <p class='price'>Rp 125.000</p>
+                    <button class='btn-buy' onclick="addToCart('Set Pisau Dapur', 125000, 'images/pisau.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/diffuser.jpg' alt='Diffuser Aromaterapi' onerror="this.src='https://via.placeholder.com/300x200?text=Diffuser+Aroma'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Diffuser Aromaterapi</h3>
+                    <p class='price'>Rp 95.000</p>
+                    <button class='btn-buy' onclick="addToCart('Diffuser Aromaterapi', 95000, 'images/diffuser.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/raksepatu.jpg' alt='Rak Sepatu' onerror="this.src='https://via.placeholder.com/300x200?text=Rak+Sepatu'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Rak Sepatu</h3>
+                    <p class='price'>Rp 65.000</p>
+                    <button class='btn-buy' onclick="addToCart('Rak Sepatu', 65000, 'images/raksepatu.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
+            <div class='product-card'>
+                <div class='img-container'>
+                    <img src='images/purifier.jpg' alt='Air Purifier' onerror="this.src='https://via.placeholder.com/300x200?text=Air+Purifier'">
+                </div>
+                <div class='product-info'>
+                    <h3 class='product-name'>Air Purifier</h3>
+                    <p class='price'>Rp 300.000</p>
+                    <button class='btn-buy' onclick="addToCart('Air Purifier', 300000, 'images/purifier.jpg')">
+                        <i class='fas fa-plus'></i> Tambah
+                    </button>
+                </div>
+            </div>
+
         </div>
     </section>
 
-    <section class="problem-solver-section">
+    <section class="problem-solver-section reveal">
         <div class="solver-container">
             <div class="solver-item">
-                <div class="icon-box">
-                    <i class="fas fa-couch"></i>
-                </div>
+                <div class="icon-box"><i class="fas fa-couch"></i></div>
                 <div class="text-box">
                     <h4>Anti Sumpek</h4>
                     <p>Solusi hemat ruang untuk hunian yang lebih lega dan rapi seketika.</p>
                 </div>
             </div>
-            
             <div class="solver-item middle-item">
-                <div class="icon-box">
-                    <i class="fas fa-tags"></i>
-                </div>
+                <div class="icon-box"><i class="fas fa-tags"></i></div>
                 <div class="text-box">
                     <h4>Estetik & Hemat</h4>
                     <p>Tampilan mewah ala Pinterest dengan harga yang ramah di kantong.</p>
                 </div>
             </div>
-
             <div class="solver-item">
-                <div class="icon-box">
-                    <i class="fas fa-shield-alt"></i>
-                </div>
+                <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
                 <div class="text-box">
                     <h4>Kualitas Awet</h4>
                     <p>Material pilihan yang tahan lama, bukan barang sekali pakai.</p>
@@ -141,7 +185,8 @@
             </div>
         </div>
     </section>
-    <section id="tentang" class="about-section">
+
+    <section id="tentang" class="about-section reveal">
         <div class="container">
             <div class="section-title">
                 <h2>Tentang Kami</h2>
@@ -169,7 +214,7 @@
         </div>
     </section>
 
-    <section id="kontak" class="contact-section">
+    <section id="kontak" class="contact-section reveal">
         <div class="container">
             <div class="section-title">
                 <h2>Hubungi Kami</h2>
@@ -240,11 +285,53 @@
     </footer>
 
     <script>
-        // --- SCRIPT UTAMA ---
         document.getElementById('year').textContent = new Date().getFullYear();
 
+        // --- 1. SCRIPT BARU: SCROLL REVEAL (Animasi Muncul) ---
+        window.addEventListener('scroll', reveal);
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100; // Jarak trigger animasi dari bawah
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+            
+            // Efek Navbar Sticky (Bayangan saat scroll)
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        }
+
+        // --- 2. SCRIPT BARU: TYPING EFFECT (Judul Hero) ---
+        const heroText = "Ciptakan Kenyamanan di Setiap Sudut Rumah";
+        const titleElement = document.getElementById("hero-title");
+        let charIndex = 0;
+
+        function typeWriter() {
+            if (charIndex < heroText.length) {
+                titleElement.innerHTML += heroText.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeWriter, 50); // Kecepatan mengetik (50ms per huruf)
+            }
+        }
+
+        // Jalankan saat halaman dimuat
+        window.onload = function() {
+            typeWriter(); // Mulai mengetik
+            reveal();     // Cek posisi scroll awal
+        };
+
+        // --- 3. LOGIKA TOKO & KERANJANG (Sama seperti sebelumnya) ---
         let cart = [];
-        const waNumber = "6287777295821"; // Nomor WA
+        const waNumber = "6287777295821"; 
 
         function addToCart(name, price, img) {
             cart.push({ name, price, img });
